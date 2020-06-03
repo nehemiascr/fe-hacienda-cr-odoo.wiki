@@ -1,5 +1,3 @@
-# Configuración
-
 Para configurar correctamente el módulo, debe ingresar al sistema los siguientes datos:
 * Llave criptográfica
 * Usuario
